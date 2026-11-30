@@ -1,0 +1,6 @@
+{
+  "appId": "com.supelikestudios.shopmanager",
+  "appName": "Supelike Shop Manager",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
